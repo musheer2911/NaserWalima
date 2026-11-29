@@ -148,6 +148,13 @@
     transition:transform .5s ease;
   }
   .person:hover{transform:translateY(-6px)}
+  .person.bride-card{
+    background-image:none;
+    background-color:rgba(24,91,72,.96);
+    border:1px solid rgba(251,246,236,.2);
+    box-shadow:inset 0 0 0 8px rgba(24,91,72,.96),inset 0 0 0 9px var(--gold),0 30px 60px -30px rgba(6,40,31,.6);
+  }
+  .person.groom-card{background-image:none}
   .person .role{font-size:.7rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}
   .person h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,6vw,2.4rem);margin:.5rem 0 .25rem;color:var(--gold-light)}
   .person .ar{font-family:var(--arabic);font-size:1.5rem;color:var(--ivory);opacity:.9}
@@ -346,7 +353,7 @@
         <h2>The Bride &amp; Groom</h2>
       </div>
       <div class="duo">
-        <article class="person reveal d1">
+        <article class="person groom-card reveal d1">
           <p class="role">The Groom</p>
           <h3>Mohd Abdul Naser Siddiqui</h3>
   <p class="deg">B. Tech (Mech.)</p>
@@ -354,7 +361,7 @@
           <p class="rel">Beloved son of Mr. Mohd Abdul Qader Siddiqui</p>
         </article>
         <span class="duo-amp reveal d2" aria-hidden="true">&amp;</span>
-        <article class="person reveal d3">
+        <article class="person bride-card reveal d3">
           <p class="role">The Bride</p>
           <h3>Farhin Fatma</h3>
   <p class="deg">B.A. (Psychology)</p>
